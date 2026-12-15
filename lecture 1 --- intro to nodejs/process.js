@@ -1,6 +1,6 @@
 // console. log(process);
 
-console. log("process.argv--->",process.argv) // command line arguments
+// console. log("process.argv--->",process.argv) // command line arguments
 
 console. log("process.version--->",process.version) // node.js version
 
@@ -14,11 +14,17 @@ console. log("process.memoryUsage--->",process.memoryUsage()) // memory usage of
 
 console. log("process.cwd--->",process.cwd()) // current working directory
 
+// console. log("process.argv--->",process.argv) // command line arguments
 
 
 
+// let name = process. argv [2]
+// console.log('Hii, ${name}');
 
+let num1 = Number(process.argv [2]);
+let num2 = Number(process.argv[3]); 
 
+console.log("Sum--->",num1 + num2);
 
 
 
