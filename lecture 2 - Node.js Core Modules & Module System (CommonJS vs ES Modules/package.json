@@ -1,0 +1,12 @@
+{
+  "name": "my-first-project",
+  "version": "1.0.0",
+  "description": "practice ho rhi hai",
+  "license": "ISC",
+  "author": "Manish Baghel",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
