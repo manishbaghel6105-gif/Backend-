@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Samsung Galaxy S24",
+    "category": "Mobile",
+    "brand": "Samsung",
+    "price": 59999,
+    "rating": 4.5,
+    "stock": 25
+  },
+  {
+    "id": 2,
+    "name": "Apple iPhone 15",
+    "category": "Mobile",
+    "brand": "Apple",
+    "price": 64999,
+    "rating": 4.7,
+    "stock": 15
+  },
+  {
+    "id": 3,
+    "name": "HP Pavilion 15",
+    "category": "Laptop",
+    "brand": "HP",
+    "price": 55999,
+    "rating": 4.3,
+    "stock": 12
+  },
+  {
+    "id": 4,
+    "name": "MacBook Air M3",
+    "category": "Laptop",
+    "brand": "Apple",
+    "price": 114999,
+    "rating": 4.8,
+    "stock": 10
+  },
+  {
+    "id": 5,
+    "name": "Nike Running Shoes",
+    "category": "Shoes",
+    "brand": "Nike",
+    "price": 3499,
+    "rating": 4.4,
+    "stock": 40
+  },
+  {
+    "id": 6,
+    "name": "Adidas Sneakers",
+    "category": "Shoes",
+    "brand": "Adidas",
+    "price": 2999,
+    "rating": 4.3,
+    "stock": 35
+  },
+  {
+    "id": 7,
+    "name": "Sony Wireless Headphones",
+    "category": "Headphones",
+    "brand": "Sony",
+    "price": 8999,
+    "rating": 4.6,
+    "stock": 20
+  },
+  {
+    "id": 8,
+    "name": "boAt Rockerz 450",
+    "category": "Headphones",
+    "brand": "boAt",
+    "price": 1499,
+    "rating": 4.2,
+    "stock": 50
+  },
+  {
+    "id": 9,
+    "name": "Samsung Smart TV",
+    "category": "Television",
+    "brand": "Samsung",
+    "price": 32999,
+    "rating": 4.5,
+    "stock": 8
+  },
+  {
+    "id": 10,
+    "name": "Apple Watch Series 9",
+    "category": "Smartwatch",
+    "brand": "Apple",
+    "price": 39999,
+    "rating": 4.7,
+    "stock": 18
+  }
+]
