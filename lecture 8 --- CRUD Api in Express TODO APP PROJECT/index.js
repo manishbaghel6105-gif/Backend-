@@ -1,11 +1,12 @@
 import express from "express";
 import crypto from "node:crypto";
 import fs from "node:fs/promises";
+import cors from "cors"
 
 const app = express();
 const PORT = 5005;
 app.use(express.json());
-
+app.use(cors())
 app.get("/", (req, res) => {
   res.send("ok");
 });
