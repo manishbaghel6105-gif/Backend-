@@ -7,6 +7,7 @@ const app = express();
 const PORT = 5005;
 app.use(express.json());
 app.use(cors())
+
 app.get("/", (req, res) => {
   res.send("ok");
 });
@@ -67,6 +68,7 @@ app.post("/todos", async (req, res) => {
 // get all todos
 app.get("/todos", async (req, res) => {
   let data = await getTodosFromFile();
+//   res.setHeader("Access-Control-Allow-Origin" , "http://127.0.0.1:5501")
   res.status(200).json({
     success: true,
     message: "Todos fetched successfully",
